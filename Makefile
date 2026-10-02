@@ -11,7 +11,7 @@ build:
 	${ZOLA} build
 
 serve:
-	${ZOLA} serve
+	${ZOLA} serve --interface 0.0.0.0
 
 # 미디어 GCS 동기화 (로컬 -> GCS)
 media-push:
