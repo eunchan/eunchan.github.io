@@ -3,7 +3,6 @@
 .cache/
 docs/static/
 /docs.old/
-Makefile
 .vscode/
 
 AGENTS.md
