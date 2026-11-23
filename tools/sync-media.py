@@ -87,7 +87,7 @@ def normalize_subpath(subpath: str | None) -> str | None:
 
 def build_rsync_cmd(cli_type: str, bin_path: str, src: str, dst: str, dry_run: bool = False) -> list[str]:
     """CLI 종류에 맞게 최적화된 rsync 명령어를 구성합니다."""
-    exclude_regex = r".*\.DS_Store$|.*\.gitkeep$"
+    exclude_regex = r".*\.DS_Store$|.*\.gitkeep$|.*\.gstmp$"
 
     if cli_type == "gcloud":
         cmd = [bin_path, "storage", "rsync", "--recursive", "-u", f"--exclude={exclude_regex}"]
