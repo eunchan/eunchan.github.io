@@ -1,6 +1,6 @@
 +++
 title = "AI로 칩 디자인"
-date = 2026-12-12
+date = 2026-12-09
 slug = "using-ai-in-chip-design"
 [extra]
 comments = true
