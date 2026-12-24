@@ -34,7 +34,7 @@ build:
 	${ZOLA} build
 
 serve:
-	${ZOLA} serve
+	${ZOLA} serve --interface 0.0.0.0
 
 # 미디어 GCS 동기화 (로컬 -> GCS)
 # raw 심볼릭 링크가 있으면 잠시 해제 후 동기화하고, RAW_MEDIA_DIR이 존재하는 머신에서만 복구
